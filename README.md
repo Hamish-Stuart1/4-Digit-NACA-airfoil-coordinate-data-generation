@@ -1,0 +1,1 @@
+This project generats coordinate data for a NACA 4-digit airfoil.  Solution is avaiable in both Excel and MATLAB.  NOTE - to customize excel versions number of points, the plots will show all selected points, graphs must be manually adjusted to just plot the number of desired points as well as filling in the user input cell.
